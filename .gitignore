@@ -1,0 +1,15 @@
+# Terraform
+terraform/.terraform/
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/terraform.tfvars
+*.tfplan
+terraform/tfplan
+
+# Build artifacts y logs
+build/
+
+# Sistema
+*.log
+.DS_Store
+Thumbs.db

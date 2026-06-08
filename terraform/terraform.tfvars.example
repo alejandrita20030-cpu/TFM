@@ -1,0 +1,9 @@
+# Copia este archivo como terraform.tfvars y rellena los valores
+environment          = "dev"
+location             = "spaincentral"
+availability_zone    = "1"                     # Spain Central: 1, 2 o 3
+project              = "tfgweb"
+mysql_admin_user     = "adminuser"
+mysql_admin_password = "CambiaEsta!Clave123"   # min 8 chars, upper+lower+number+special
+alert_email          = "tu-email@ejemplo.com"
+mysql_db_name        = "tasksdb"
